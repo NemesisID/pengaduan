@@ -22,8 +22,8 @@
                 <!-- Kolom kiri -->
                 <div>
                     <div class="mb-4">
-                        <label for="nama" class="block font-semibold mb-1">Nama Baru</label>
-                        <input type="text" name="nama" id="nama" value="{{ old('nama', $user->nama) }}"
+                        <label for="name" class="block font-semibold mb-1">Nama Baru</label>
+                        <input type="text" name="name" id="name" value="{{ old('name', $user->name) }}"
                             class="w-full border rounded px-4 py-2" required>
                     </div>
 

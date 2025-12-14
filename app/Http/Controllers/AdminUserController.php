@@ -27,13 +27,13 @@ class AdminUserController extends Controller
         $user = User::findOrFail($id);
 
         $request->validate([
-            'nama' => 'required|string|max:255',
+            'name' => 'required|string|max:255',
             'email' => 'required|email|unique:users,email,' . $id,
             'telepon' => 'nullable|string|max:20',
             'alamat' => 'nullable|string|max:255',
         ]);
 
-        $user->update($request->only(['nama', 'email', 'telepon', 'alamat']));
+        $user->update($request->only(['name', 'email', 'telepon', 'alamat']));
 
         return redirect()->route('admin.users.index')->with('success', 'Data user berhasil diperbarui.');
     }

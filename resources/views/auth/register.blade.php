@@ -27,7 +27,7 @@
                 <form method="POST" action="{{ route('register') }}">
                     @csrf
 
-                    <input type="text" name="nama" required
+                    <input type="text" name="name" required
                         class="w-full px-3 py-2 mb-4 bg-gray-200 border-b-4 border-black rounded"
                         placeholder="Nama Lengkap" />
 

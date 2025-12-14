@@ -10,7 +10,7 @@
 
             <div class="mb-4">
                 <label class="block font-medium">Nama</label>
-                <input type="text" name="nama" value="{{ old('nama', $user->nama) }}"
+                <input type="text" name="name" value="{{ old('name', $user->name) }}"
                     class="w-full border rounded px-3 py-2" required>
             </div>
 

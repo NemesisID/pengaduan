@@ -5,7 +5,7 @@
         style="background-image: url('{{ asset('img/bg-dashboard.png') }}')">
         {{-- konten dashboard --}}
         <div class="max-w-7xl mx-auto bg-transparent text-blue-800">
-            <!-- <h2 class="text-lg sm:text-xl font-semibold mb-5">Selamat datang {{ Auth::user()->nama ?? 'User' }}</h2> -->
+            <!-- <h2 class="text-lg sm:text-xl font-semibold mb-5">Selamat datang {{ Auth::user()->name ?? 'User' }}</h2> -->
 
             <h1 class="text-3xl sm:text-4xl font-extrabold leading-tight mb-4">
                 Bersama Membangun Desa: Sampaikan Aspirasi,<br class="hidden sm:block">

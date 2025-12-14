@@ -7,9 +7,9 @@
             <div class="flex items-center mb-6">
                 <div
                     class="w-20 h-20 rounded-full border-2 border-black bg-gray-300 text-3xl font-bold text-black flex items-center justify-center mr-4">
-                    {{ strtoupper(substr(Auth::user()->nama, 0, 1)) }}
+                    {{ strtoupper(substr(Auth::user()->name, 0, 1)) }}
                 </div>
-                <h2 class="text-2xl font-bold">{{ Auth::user()->nama ?? 'User' }}</h2>
+                <h2 class="text-2xl font-bold">{{ Auth::user()->name ?? 'User' }}</h2>
             </div>
 
             <div class="mb-6">

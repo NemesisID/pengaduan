@@ -3,7 +3,7 @@
 @section('content')
     <div class="bg-white min-h-screen py-1 p-6">
         <div class="max-w-8xl mx-auto bg-white  rounded-lg overflow-hidden sm:px-1 lg:px-1">
-            <h2 class="text-2xl font-bold text-black mb-6 mt-4">Data Saran Pembangunanmu {{ Auth::user()->nama ?? 'User' }}</h2>
+            <h2 class="text-2xl font-bold text-black mb-6 mt-4">Data Saran Pembangunanmu {{ Auth::user()->name ?? 'User' }}</h2>
         </div>
         @if ($saran->isEmpty())
             <div class="bg-white p-6 rounded shadow">

@@ -33,7 +33,7 @@
                 <div class="relative group">
                     <button
                         class="w-10 h-10 bg-blue-700 text-white rounded-full flex items-center justify-center font-bold">
-                        {{ strtoupper(substr(Auth::user()->nama ?? 'U', 0, 1)) }}
+                        {{ strtoupper(substr(Auth::user()->name ?? 'U', 0, 1)) }}
                     </button>
                     <div
                         class="absolute right-0 w-48 bg-white border rounded shadow-lg hidden group-hover:block z-50">

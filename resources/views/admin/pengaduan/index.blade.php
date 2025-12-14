@@ -23,7 +23,7 @@
                 <tbody>
                     @foreach ($pengaduan as $item)
                         <tr>
-                            <td class="border px-3 py-2">{{ $item->user->nama }}</td>
+                            <td class="border px-3 py-2">{{ $item->user->name }}</td>
                             <td class="border px-3 py-2">{{ $item->tanggal }}</td>
                             <td class="border px-3 py-2">{{ $item->waktu }}</td>
                             <td class="border px-3 py-2 break-words max-w-[180px]">{{ $item->lokasi }}</td>

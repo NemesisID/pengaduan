@@ -20,7 +20,7 @@
                 <tbody>
                     @foreach ($saran as $item)
                         <tr>
-                            <td class="border px-3 py-2">{{ $item->user->nama }}</td>
+                            <td class="border px-3 py-2">{{ $item->user->name }}</td>
                             <td class="border px-3 py-2">{{ $item->jenis }}</td>
                             <td class="border px-3 py-2">{{ $item->lokasi }}</td>
                             <td class="border px-3 py-2">{{ $item->lokasi_detail }}</td>

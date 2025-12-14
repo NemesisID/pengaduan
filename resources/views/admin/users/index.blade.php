@@ -20,7 +20,7 @@
                 <tbody>
                     @foreach ($users as $user)
                         <tr>
-                            <td class="border px-3 py-2">{{ $user->nama }}</td>
+                            <td class="border px-3 py-2">{{ $user->name }}</td>
                             <td class="border px-3 py-2">{{ $user->email }}</td>
                             <td class="border px-3 py-2">{{ $user->telepon }}</td>
                             <td class="border px-3 py-2">{{ $user->alamat }}</td>

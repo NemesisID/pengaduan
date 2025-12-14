@@ -32,13 +32,13 @@ class ProfileController extends Controller
         $user = $request->user();
 
         $request->validate([
-            'nama' => 'required|string|max:255',
+            'name' => 'required|string|max:255',
             'email' => 'required|email|max:255|unique:users,email,' . $user->id,
             'telepon' => 'nullable|string|max:20',
             'alamat' => 'nullable|string|max:255',
         ]);
 
-        $user->update($request->only('nama', 'email', 'telepon', 'alamat'));
+        $user->update($request->only('name', 'email', 'telepon', 'alamat'));
 
         if ($request->filled(['current_password', 'password', 'password_confirmation'])) {
             $request->validate([
